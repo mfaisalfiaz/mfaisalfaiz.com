@@ -12,3 +12,9 @@ website is also pushed here, under `live-source/`, in the same task.
   assemble on load, pointer/finger scatter + reform, idle shimmer.
 - `app/page.js` — hero h1 replaced with `<NameParticles />` (sr-only h1 kept).
 - `app/store-fix.css` — Playfair italic 800 font import + particle CSS appended.
+
+### Rolled back same evening (2027-01-02)
+The particle name overlapped content below the hero on the live site.
+Faisal ordered it stopped and restored as before; production was rolled
+back to the previous deployment. The live site does NOT currently run
+the particle name. Files here are kept as a record only.
